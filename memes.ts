@@ -53,6 +53,27 @@ export const getYoutube = (meme: Meme) => {
 
 const memes: Meme[] = [
   {
+    url: "ai-cocaine",
+    title: "AI Cocaine",
+    image: "https://img.youtube.com/vi/ACL7_EsfIio/maxresdefault.jpg",
+    width: 1280,
+    height: 720,
+    alt: "Man stood at a podium. Caption reads: Dave Kerr - Bipolar Disorder, Dysregulation, and AI - AI Native DevCon June 2026",
+    youtube: {
+      index: 15,
+      v: "ACL7_EsfIio",
+      start: 21 * 60 + 12,
+      end: 21 * 60 + 51,
+    },
+    caption: `"Your AI speaks to you like someone who's on cocaine" - Dave Kerr`,
+    footnotes: [
+      {
+        text: `"'Bipolar Disorder, Dysregulation, and AI' talk at AI Native DevCon, Dave Kerr, June 2026`,
+        link: "https://www.youtube.com/watch?v=ACL7_EsfIio&list=PLISstAySqk7KtlYPFps1ZnK9xNIMSVkDD&index=2&t=157s",
+      },
+    ],
+  },
+  {
     url: "its-pancake-day-2026",
     title: "It's Pancake Day 2026",
     image:
@@ -81,7 +102,6 @@ const memes: Meme[] = [
       start: 3 * 60 + 53,
       end: 4 * 60 + 34,
     },
-    unlisted: true,
   },
   {
     url: "purpose-not-pressure",
