@@ -83,12 +83,6 @@ header {
   justify-items: center;
 }
 
-header img {
-  width: 300px;
-  height: auto;
-  border-radius: initial;
-}
-
 .headline-link {
   flex: 1;
 }
